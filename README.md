@@ -8,16 +8,38 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/vrajsutariya/LeetCode/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/vrajsutariya/LeetCode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/vrajsutariya/LeetCode/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/vrajsutariya/LeetCode/tree/master/0507-perfect-number) |
 ## Array
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vrajsutariya/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/vrajsutariya/LeetCode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/vrajsutariya/LeetCode/tree/master/0204-count-primes) |
 | [0485-max-consecutive-ones](https://github.com/vrajsutariya/LeetCode/tree/master/0485-max-consecutive-ones) |
 ## Two Pointers
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vrajsutariya/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/vrajsutariya/LeetCode/tree/master/0189-rotate-array) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/vrajsutariya/LeetCode/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/vrajsutariya/LeetCode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/vrajsutariya/LeetCode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/vrajsutariya/LeetCode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/vrajsutariya/LeetCode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
