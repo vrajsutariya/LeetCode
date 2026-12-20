@@ -48,5 +48,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/vrajsutariya/LeetCode/tree/master/0125-valid-palindrome) |
+| [0205-isomorphic-strings](https://github.com/vrajsutariya/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/vrajsutariya/LeetCode/tree/master/0344-reverse-string) |
+## Hash Table
+|  |
+| ------- |
+| [0205-isomorphic-strings](https://github.com/vrajsutariya/LeetCode/tree/master/0205-isomorphic-strings) |
 <!---LeetCode Topics End-->
