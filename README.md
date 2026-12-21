@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/vrajsutariya/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/vrajsutariya/LeetCode/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/vrajsutariya/LeetCode/tree/master/0507-perfect-number) |
+| [1903-largest-odd-number-in-string](https://github.com/vrajsutariya/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 ## Array
 |  |
 | ------- |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/vrajsutariya/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/vrajsutariya/LeetCode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/vrajsutariya/LeetCode/tree/master/0344-reverse-string) |
+| [1903-largest-odd-number-in-string](https://github.com/vrajsutariya/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 ## Hash Table
 |  |
 | ------- |
@@ -60,4 +62,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/vrajsutariya/LeetCode/tree/master/0242-valid-anagram) |
+## Greedy
+|  |
+| ------- |
+| [1903-largest-odd-number-in-string](https://github.com/vrajsutariya/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 <!---LeetCode Topics End-->
