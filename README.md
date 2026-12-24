@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/vrajsutariya/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/vrajsutariya/LeetCode/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/vrajsutariya/LeetCode/tree/master/0507-perfect-number) |
+| [0509-fibonacci-number](https://github.com/vrajsutariya/LeetCode/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/vrajsutariya/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 ## Array
 |  |
@@ -92,4 +93,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/vrajsutariya/LeetCode/tree/master/0451-sort-characters-by-frequency) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/vrajsutariya/LeetCode/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/vrajsutariya/LeetCode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/vrajsutariya/LeetCode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
