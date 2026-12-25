@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/vrajsutariya/LeetCode/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/vrajsutariya/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/vrajsutariya/LeetCode/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/vrajsutariya/LeetCode/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/vrajsutariya/LeetCode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/vrajsutariya/LeetCode/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/vrajsutariya/LeetCode/tree/master/1903-largest-odd-number-in-string) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vrajsutariya/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/vrajsutariya/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/vrajsutariya/LeetCode/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/vrajsutariya/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/vrajsutariya/LeetCode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/vrajsutariya/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/vrajsutariya/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -66,11 +68,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0205-isomorphic-strings](https://github.com/vrajsutariya/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/vrajsutariya/LeetCode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/vrajsutariya/LeetCode/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/vrajsutariya/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 ## Sorting
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/vrajsutariya/LeetCode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/vrajsutariya/LeetCode/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/vrajsutariya/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 ## Greedy
 |  |
@@ -108,4 +112,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/vrajsutariya/LeetCode/tree/master/0509-fibonacci-number) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/vrajsutariya/LeetCode/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/vrajsutariya/LeetCode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
