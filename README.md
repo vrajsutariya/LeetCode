@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/vrajsutariya/LeetCode/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/vrajsutariya/LeetCode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/vrajsutariya/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/vrajsutariya/LeetCode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/vrajsutariya/LeetCode/tree/master/0268-missing-number) |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/vrajsutariya/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vrajsutariya/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0048-rotate-image](https://github.com/vrajsutariya/LeetCode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/vrajsutariya/LeetCode/tree/master/0054-spiral-matrix) |
 | [0118-pascals-triangle](https://github.com/vrajsutariya/LeetCode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/vrajsutariya/LeetCode/tree/master/0119-pascals-triangle-ii) |
@@ -147,5 +149,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/vrajsutariya/LeetCode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/vrajsutariya/LeetCode/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
