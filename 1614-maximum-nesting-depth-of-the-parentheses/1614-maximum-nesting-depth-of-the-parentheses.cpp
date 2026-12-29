@@ -1,14 +1,14 @@
 class Solution {
 public:
     int maxDepth(string s) {
-        int count=0, maxDepth=0;
+        int depth=0, maxDepth=0;
 
         for(char ch: s) {
             if(ch=='(') {
-                count++;
-                maxDepth=max(maxDepth, count);
+                depth++;
+                maxDepth=max(maxDepth, depth);
             } else if(ch==')') {
-                count--;
+                depth--;
             }
         }
 
